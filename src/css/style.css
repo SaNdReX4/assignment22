@@ -1,0 +1,163 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+#addNewUser {
+  padding: 12px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+
+#addNewUser:hover {
+  background-color: #0056b3;
+}
+
+#users-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 25px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  background-color: white;
+}
+
+#users-table th,
+#users-table td {
+  border: 1px solid #dee2e6;
+  padding: 12px;
+  text-align: left;
+  font-size: 14px;
+}
+
+#users-table th {
+  background-color: #e9ecef;
+  color: #495057;
+  font-weight: bold;
+}
+
+#users-table tr:nth-child(even) {
+  background-color: #f8f9fa;
+}
+
+#users-table tr:hover {
+  background-color: #e2f0ff;
+}
+
+.edit-user-btn,
+.delete-user-btn {
+  padding: 6px 12px;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: opacity 0.3s ease;
+  min-width: 70px;
+}
+
+.edit-user-btn {
+  background-color: #28a745;
+  margin-right: 5px;
+}
+
+.delete-user-btn {
+  background-color: #dc3545;
+}
+
+.edit-user-btn:hover,
+.delete-user-btn:hover {
+  opacity: 0.9;
+}
+
+#userFormDialog {
+  border: 1px solid #ccc;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  width: 90%;
+  max-width: 500px;
+}
+
+#userFormDialog h3 {
+  color: #007bff;
+  margin-top: 0;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #007bff;
+  padding-bottom: 5px;
+}
+
+#registration-form label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #555;
+}
+
+#registration-form input[type="text"],
+#registration-form input[type="email"] {
+  width: calc(100% - 12px);
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ced4da;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+#registration-form input[type="radio"] {
+  margin-right: 5px;
+}
+
+#registration-form #genderMale,
+#registration-form #genderFemale {
+  margin-right: 15px;
+}
+
+#registration-form button[type="submit"] {
+  background-color: #28a745;
+}
+
+#registration-form button#close {
+  background-color: #6c757d;
+}
+
+#registration-form button {
+  padding: 10px 15px;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-right: 10px;
+  font-size: 15px;
+  transition: background-color 0.3s ease;
+}
+
+#registration-form button[type="submit"]:hover {
+  background-color: #1e7e34;
+}
+
+#registration-form button#close:hover {
+  background-color: #5a6268;
+}
+
+.loading-message {
+  text-align: center;
+  color: gray;
+  font-style: italic;
+}
+
+.gender-selection {
+  margin-bottom: 20px;
+}
+
+.gender-selection label {
+  display: inline;
+  font-weight: normal;
+  margin-right: 10px;
+}
